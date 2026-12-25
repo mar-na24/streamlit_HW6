@@ -22,8 +22,10 @@
    ```
 
 ## Онлайн-версія
-Посилання на Streamlit Community Cloud: `https://YOUR-APP.streamlit.app` (додати після публікації).
+
+Посилання на Streamlit Community Cloud: `https://apphw6git-ahbe5aw4zaghrtwygi6lqt.streamlit.app/`.
 
 ## Скриншоти
+
 - `screen_main.png` — головний екран із метриками, таблицею та графіками
 - `screen_error.png` — повідомлення про помилку (`st.error`) без traceback
